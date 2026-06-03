@@ -1,0 +1,25 @@
+# Environment variables (Crucial: Protects your API keys!)
+.env
+
+# Virtual Environment
+venv/
+.venv/
+env/
+
+# Cloned Repository Files (saves GitHub storage & privacy)
+data/
+
+# Local Vector Database & Cached Metadata
+vector_store/
+
+# Python compiled files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Operating system files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
